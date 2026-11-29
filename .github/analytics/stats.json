@@ -4954,6 +4954,23 @@
           "vizite": 6,
           "vizitatori_unici": 6
         }
+      ],
+      "clones_total": 4,
+      "clones_unice": 2,
+      "views_total": 1,
+      "views_unice": 1
+    },
+    "2026-11-29": {
+      "stars": 1,
+      "forks": 1,
+      "watchers": 0,
+      "open_issues": 0,
+      "referrers": [
+        {
+          "sursa": "github.com",
+          "vizite": 7,
+          "vizitatori_unici": 7
+        }
       ]
     }
   },
@@ -4969,5 +4986,5 @@
     "1.1.0": 0,
     "1.0.0": 2
   },
-  "ultima_actualizare": "2026-11-28T14:47:16Z"
+  "ultima_actualizare": "2026-11-29T14:47:12Z"
 }
