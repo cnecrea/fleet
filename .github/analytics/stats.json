@@ -5236,7 +5236,11 @@
           "vizite": 1,
           "vizitatori_unici": 1
         }
-      ]
+      ],
+      "clones_total": 22,
+      "clones_unice": 12,
+      "views_total": 0,
+      "views_unice": 0
     },
     "2026-12-13": {
       "stars": 2,
@@ -5248,6 +5252,33 @@
           "sursa": "github.com",
           "vizite": 2,
           "vizitatori_unici": 2
+        },
+        {
+          "sursa": "hubinteligent.org",
+          "vizite": 1,
+          "vizitatori_unici": 1
+        },
+        {
+          "sursa": "lm.facebook.com",
+          "vizite": 1,
+          "vizitatori_unici": 1
+        }
+      ],
+      "clones_total": 17,
+      "clones_unice": 9,
+      "views_total": 0,
+      "views_unice": 0
+    },
+    "2026-12-14": {
+      "stars": 2,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "referrers": [
+        {
+          "sursa": "github.com",
+          "vizite": 1,
+          "vizitatori_unici": 1
         },
         {
           "sursa": "hubinteligent.org",
@@ -5274,5 +5305,5 @@
     "1.1.0": 0,
     "1.0.0": 2
   },
-  "ultima_actualizare": "2026-12-13T20:39:22Z"
+  "ultima_actualizare": "2026-12-14T23:57:40Z"
 }
